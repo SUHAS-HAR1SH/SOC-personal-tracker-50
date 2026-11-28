@@ -1,0 +1,8 @@
+{
+  "name": "SOC50 — L1 Regulator & 50-Day Tracker",
+  "description": "A 50-day SOC Analyst L1 career preparation tracker featuring daily missions, a 30-minute stuck rule timer, habit regulator, interactive 50-day grid, 18-node skill tree, 5 portfolio projects, job application tracker, Sunday review, and resource vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
